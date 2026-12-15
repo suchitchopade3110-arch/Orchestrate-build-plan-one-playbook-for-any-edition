@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 600" width="760" height="600" role="img" aria-label="The model decides; code feeds it, checks it and can replay it" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#818b98"/></marker></defs>
+<text x="24" y="30" font-size="15" font-weight="600" fill="#1f2328">The model decides; code feeds it, checks it and can replay it</text>
+<g fill="none" stroke="#818b98" stroke-width="1.25">
+<path d="M344 92H416" marker-end="url(#a)"/>
+<path d="M576 128V184" marker-end="url(#a)"/>
+<path d="M416 216H344" marker-end="url(#a)"/>
+<path d="M344 256H416" marker-end="url(#a)"/>
+<path d="M520 288V344" marker-end="url(#a)"/>
+<path d="M632 344V288" marker-end="url(#a)"/>
+<path d="M416 388H344" marker-end="url(#a)"/>
+<path d="M520 432V488" marker-end="url(#a)"/>
+<path d="M632 488V432" marker-end="url(#a)"/>
+<path d="M184 432V488" marker-end="url(#a)"/>
+<path d="M416 532H344" marker-end="url(#a)"/>
+</g>
+<rect x="24" y="56" width="320" height="72" rx="8" fill="none" stroke="#818b98" stroke-width="1.25"/>
+<text x="40" y="80" font-weight="600" fill="#1f2328">1 Load (code)</text>
+<text x="40" y="96" font-size="11.5" fill="#59636e">Joins the files, keeps ids, applies the</text>
+<text x="40" y="112" font-size="11.5" fill="#59636e">cut-off date, lists files it could not read</text>
+<rect x="416" y="56" width="320" height="72" rx="8" fill="none" stroke="#818b98" stroke-width="1.25"/>
+<text x="432" y="80" font-weight="600" fill="#1f2328">2 Scope check (code)</text>
+<text x="432" y="96" font-size="11.5" fill="#59636e">Handles empty, off-topic and injected</text>
+<text x="432" y="112" font-size="11.5" fill="#59636e">rows before any model call</text>
+<rect x="24" y="184" width="320" height="104" rx="8" fill="none" stroke="#818b98" stroke-width="1.25"/>
+<text x="40" y="208" font-weight="600" fill="#1f2328">Exact tools (code)</text>
+<text x="40" y="224" font-size="11.5" fill="#59636e">Search the records</text>
+<text x="40" y="240" font-size="11.5" fill="#59636e">Open one piece of evidence</text>
+<text x="40" y="256" font-size="11.5" fill="#59636e">Show history up to a date</text>
+<text x="40" y="272" font-size="11.5" fill="#59636e">Work out the main calculation</text>
+<rect x="416" y="184" width="320" height="104" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="2"/>
+<text x="432" y="208" font-weight="600" fill="#1f2328">3 Agent loop (model)</text>
+<text x="432" y="224" font-size="11.5" fill="#1f2328">Chooses what to open</text>
+<text x="432" y="240" font-size="11.5" fill="#1f2328">Decides and submits a typed answer</text>
+<text x="432" y="256" font-size="11.5" fill="#1f2328">Cites only evidence it opened</text>
+<text x="432" y="272" font-size="11.5" fill="#1f2328">Stops at a step and cost cap per case</text>
+<rect x="416" y="344" width="320" height="88" rx="8" fill="none" stroke="#818b98" stroke-width="1.25"/>
+<text x="432" y="368" font-weight="600" fill="#1f2328">4 Verify (code)</text>
+<text x="432" y="384" font-size="11.5" fill="#59636e">Rebuilds the answer from raw data</text>
+<text x="432" y="400" font-size="11.5" fill="#59636e">Checks ids, sums, limits, allowed values</text>
+<text x="432" y="416" font-size="11.5" fill="#59636e">Rejects only what it can disprove</text>
+<rect x="24" y="344" width="320" height="88" rx="8" fill="none" stroke="#818b98" stroke-width="1.25"/>
+<text x="40" y="368" font-weight="600" fill="#1f2328">5 Write (code)</text>
+<text x="40" y="384" font-size="11.5" fill="#59636e">Checks row count, ids and columns,</text>
+<text x="40" y="400" font-size="11.5" fill="#59636e">then writes output.csv</text>
+<text x="40" y="416" font-size="11.5" fill="#59636e">Refuses to write a bad file</text>
+<rect x="416" y="488" width="320" height="88" rx="8" fill="none" stroke="#818b98" stroke-width="1.25"/>
+<text x="432" y="512" font-weight="600" fill="#1f2328">Trace, one file per case</text>
+<text x="432" y="528" font-size="11.5" fill="#59636e">Every model reply, failed ones included</text>
+<text x="432" y="544" font-size="11.5" fill="#59636e">Every tool call and check result</text>
+<text x="432" y="560" font-size="11.5" fill="#59636e">Tokens, cost and time</text>
+<rect x="24" y="488" width="320" height="88" rx="8" fill="none" stroke="#818b98" stroke-width="1.25"/>
+<text x="40" y="512" font-weight="600" fill="#1f2328">Evaluator (separate code)</text>
+<text x="40" y="528" font-size="11.5" fill="#59636e">Reads raw data, output.csv and the trace</text>
+<text x="40" y="544" font-size="11.5" fill="#59636e">Imports nothing from the agent</text>
+<text x="40" y="560" font-size="11.5" fill="#59636e">Written before the agent</text>
+<text x="380" y="208" text-anchor="middle" font-size="11.5" fill="#59636e">calls</text>
+<text x="380" y="274" text-anchor="middle" font-size="11.5" fill="#59636e">results</text>
+<text x="510" y="320" text-anchor="end" font-size="11.5" fill="#59636e">submits</text>
+<text x="642" y="320" text-anchor="start" font-size="11.5" fill="#59636e">fails: one repair</text>
+<text x="380" y="380" text-anchor="middle" font-size="11.5" fill="#59636e">passes</text>
+<text x="510" y="464" text-anchor="end" font-size="11.5" fill="#59636e">saved</text>
+<text x="642" y="464" text-anchor="start" font-size="11.5" fill="#59636e">replay, $0</text>
+</svg>
